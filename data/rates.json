@@ -9,17 +9,17 @@
     "2026": 2600
   },
   "perGbp": {
-    "USD": 1.2778,
-    "EUR": 1.1955,
-    "ZAR": 22.6784,
-    "CAD": 1.8434,
-    "AUD": 1.9779,
+    "USD": 1.2777,
+    "EUR": 1.1959,
+    "ZAR": 22.674,
+    "CAD": 1.8428,
+    "AUD": 1.9791,
     "KES": 167,
-    "NGN": 1715,
-    "INR": 118.0031,
-    "AED": 4.6928
+    "NGN": 1722,
+    "INR": 118.0114,
+    "AED": 4.6923
   },
-  "liveGbpToMwk": 2235,
-  "ratesUpdated": "2026-12-19",
+  "liveGbpToMwk": 2234,
+  "ratesUpdated": "2026-12-20",
   "ratesSource": "open.er-api.com"
 }
